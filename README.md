@@ -40,19 +40,19 @@ Kullanıcılar Telegram üzerinden şehir adı yazarak veya konum paylaşarak ha
 ## 📸 Ekran Görüntüleri
 
 ### Ana İş Akışı
-![Ana İş Akışı](ana-is-akisi.png)
+![Ana İş Akışı](screenshots/ana-is-akisi.png)
 
 ### Günlük Hava Durumu İş Akışı
-![Günlük Hava Durumu](gunluk-hava-durumu.png)
+![Günlük Hava Durumu](screenshots/gunluk-hava-durumu.png)
 
 ### Günlük Hava Durumu Telegram Mesajı
-![Günlük Telegram Mesajı](gunluk-hava-durumu-telegram-mesaj.png)
+![Günlük Telegram Mesajı](screenshots/gunluk-hava-durumu-telegram-mesaj.png)
 
 ### Şehir Sorgulama
-![Şehir Sorgulama](sehir-sorgulama.png)
+![Şehir Sorgulama](screenshots/sehir-sorgulama.png)
 
 ### Konum Sorgulama
-![Konum Sorgulama](konum-sorgulama.png)
+![Konum Sorgulama](screenshots/konum-sorgulama.png)
 
 ## 📌 Proje Hakkında
 
