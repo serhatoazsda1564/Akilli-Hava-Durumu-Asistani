@@ -37,6 +37,23 @@ Kullanıcılar Telegram üzerinden şehir adı yazarak veya konum paylaşarak ha
 5. Gerekli Chat ID ve konum ayarlarını düzenleyin.
 6. İş akışlarını yayınlayın.
 
+## 📸 Ekran Görüntüleri
+
+### Ana İş Akışı
+![Ana İş Akışı](ana-is-akisi.png)
+
+### Günlük Hava Durumu İş Akışı
+![Günlük Hava Durumu](gunluk-hava-durumu.png)
+
+### Günlük Hava Durumu Telegram Mesajı
+![Günlük Telegram Mesajı](gunluk-hava-durumu-telegram-mesaj.png)
+
+### Şehir Sorgulama
+![Şehir Sorgulama](sehir-sorgulama.png)
+
+### Konum Sorgulama
+![Konum Sorgulama](konum-sorgulama.png)
+
 ## 📌 Proje Hakkında
 
 Bu proje, API kullanımı, otomasyon sistemleri, Telegram bot entegrasyonu ve gerçek zamanlı veri aktarımı konularında uygulamalı deneyim kazanmak amacıyla geliştirilmiştir.
